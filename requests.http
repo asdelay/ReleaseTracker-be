@@ -1,0 +1,26 @@
+@baseUrl = http://localhost:8000
+
+
+GET {{baseUrl}}/
+Accept: application/json
+
+GET {{baseUrl}}/releases
+Accept: application/json
+
+GET {{baseUrl}}/releases/1
+Accept: application/json
+
+POST {{baseUrl}}/releases
+Content-Type: application/json
+
+{
+  "version": "0.0.0",
+  "notes": "very important notes"
+}
+
+PATCH {{baseUrl}}/releases/1
+Content-Type: application/json
+
+{
+    "releaseStatus": 1
+}

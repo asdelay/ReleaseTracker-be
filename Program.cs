@@ -20,8 +20,6 @@ var app = builder.Build();
 
 app.UseHttpsRedirection();
 app.UseCors("Frontend");
-app.UseAuthentication();
-app.UseAuthorization();
 
 if (app.Environment.IsDevelopment())
 {
